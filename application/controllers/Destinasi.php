@@ -101,9 +101,7 @@ public function index_put($id = null) {
     // ================= UPDATE =================
     $updated = $this->Destinasi_model->update($id, $data);
     if ($updated) {
-      // tambahkan ID ke response
         $data['id_wisata'] = $id;
-
         $this->response([
             'status'  => true,
             'message' => 'Destinasi berhasil diupdate',

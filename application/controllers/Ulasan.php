@@ -8,7 +8,6 @@ class Ulasan extends REST_Controller {
     public function __construct() {
         parent::__construct();
         $this->load->model('Ulasan_model');
-        // Set timezone agar waktu created_at sesuai waktu lokal (WIB)
         date_default_timezone_set('Asia/Jakarta'); 
     }
 

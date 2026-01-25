@@ -29,7 +29,7 @@ class Riwayat extends REST_Controller {
             ], REST_Controller::HTTP_OK);
         } else {
             $this->response([
-                'status' => true, // Tetap true tapi data kosong
+                'status' => true, 
                 'message' => 'Belum ada riwayat transaksi',
                 'data' => []
             ], REST_Controller::HTTP_OK);

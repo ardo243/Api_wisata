@@ -103,12 +103,12 @@ class Auth extends RestController {
             return;
         }
 
-        // --- BAGIAN INI YANG SAYA PERBAIKI ---
+   
         $session_data = [
             'id_user'   => $user->id_user,
             'username'  => $user->username,
             'email'     => $user->email,
-            'no_telpon' => $user->no_telpon, // <--- INI PENTING!
+            'no_telpon' => $user->no_telpon, 
             'logged_in' => TRUE
         ];
         // -------------------------------------
