@@ -12,4 +12,12 @@ class user_model extends CI_Model {
     public function cekEmail($email) {
         return $this->db->get_where('akun', ['email' => $email])->num_rows();
     }
+
+    public function getAll() {
+        return $this->db->get('akun')->result();
+    }
+
+    public function delete($id) {
+        return $this->db->delete('akun', ['id_user' => $id]);
+    }
 }
